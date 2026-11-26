@@ -94,3 +94,16 @@ Revisa los archivos de entrada y las dependencias de cada carpeta antes de ejecu
 - [Repositorio de origen](https://github.com/mac2394q/developer-roadmap)
 - [Proyecto del que deriva](https://github.com/nilbuild/developer-roadmap)
 - Licencia de origen en [LICENSE](./LICENSE).
+
+<!-- station-x-repository-guide:start -->
+
+## Guía de esta copia
+
+### Cómo consultar las guías
+Las rutas de aprendizaje se recorren desde los apartados de introducción, frontend, backend y DevOps del README original. Usa cada diagrama para identificar temas y seguir sus referencias.
+### Mantener las fuentes
+[img](./img) contiene los diagramas publicados, [src](./src) sus fuentes y [translations](./translations) las traducciones disponibles. Al actualizar una ruta, conserva el vínculo entre la imagen, su fuente y la traducción correspondiente.
+### Revisión editorial
+Comprueba que cada enlace abra la guía prevista y que los diagramas se lean a tamaño completo. [CONTRIBUTING.md](./CONTRIBUTING.md) recoge las pautas del proyecto original.
+
+<!-- station-x-repository-guide:end -->
