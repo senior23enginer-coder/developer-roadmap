@@ -76,3 +76,21 @@ If you think any of the roadmaps can be improved, feel free to discuss it in the
 ## License
 
 Have a look at the [license file](./LICENSE) for details
+
+## Ficha del proyecto
+
+Copia de una guía visual de aprendizaje para desarrollo web, con traducciones y diagramas.
+
+### Contenido
+
+- [translations](./translations), [img](./img), [src](./src).
+
+### Uso
+
+Revisa los archivos de entrada y las dependencias de cada carpeta antes de ejecutar el contenido.
+
+### Origen
+
+- [Repositorio de origen](https://github.com/mac2394q/developer-roadmap)
+- [Proyecto del que deriva](https://github.com/nilbuild/developer-roadmap)
+- Licencia de origen en [LICENSE](./LICENSE).
